@@ -36,7 +36,7 @@
 <body>
 
   <h1>Privacy Policy</h1>
-  <p class="subtitle">Pack the Van &nbsp;·&nbsp; Effective: December 3, 2026 &nbsp;·&nbsp; Last updated: December 3, 2026</p>
+  <p class="subtitle">Pack the Van &nbsp;·&nbsp; Effective: December 3, 2026 &nbsp;·&nbsp; Last updated: December 4, 2026</p>
 
   <h2>Overview</h2>
   <p>
@@ -49,7 +49,8 @@
     <li><strong>the web version</strong>, played in a browser on a web game portal.</li>
   </ul>
   <p>
-    Tinker Apps does not operate its own game servers, does not offer user accounts, and does
+    Tinker Apps does not operate its own game servers, does not offer user accounts of its own
+    (the Play app's optional Google Play Games sign-in uses your existing Google account), and does
     not intentionally collect or store gameplay-related personal data on its own
     infrastructure. However, Tinker Apps chooses to integrate certain third-party services
     (Google services in the Play app; the portal's own software in the web version) that
@@ -103,6 +104,11 @@
         <td>Crash logs, device diagnostics, installation identifiers</td>
       </tr>
       <tr>
+        <td>Google Play Games Services</td>
+        <td>Optional sign-in, achievements, leaderboards and cloud save</td>
+        <td>Play Games Player ID and profile, your saved game progress, achievements unlocked and leaderboard scores (only if you sign in)</td>
+      </tr>
+      <tr>
         <td>Google Play Billing</td>
         <td>The optional Remove Ads purchase</td>
         <td>Purchase transactions (no payment details are stored by Tinker Apps)</td>
@@ -147,9 +153,10 @@
   <h2>Data We Collect</h2>
   <p>
     Tinker Apps does not operate its own game servers and does not intentionally collect or
-    store gameplay-related personal data on its own infrastructure. There is no sign-in and
-    no user account of any kind, and the game never asks for your name, email address or
-    any other contact details.
+    store gameplay-related personal data on its own infrastructure. The game has no
+    account of its own and never asks for your name, email address or any other contact
+    details. In the Play app you can optionally sign in with Google Play Games (see
+    <em>Google Play Games Services</em> below).
   </p>
   <p>
     Your game progress — including which routes you have delivered and the stars you earned
@@ -162,9 +169,11 @@
     record. Game data is designed not to include directly identifying personal information.
   </p>
   <p>
-    In the Play app there is no cloud save: clearing the app's data or uninstalling the app
-    erases your progress (the Remove Ads purchase can still be restored through Google Play —
-    see below). In the web version, see <em>Playing on a Web Game Portal</em> for how
+    In the Play app, if you are signed in to Google Play Games, a copy of this save is also
+    kept in Google Play Saved Games so it can be restored after a reinstall or on another
+    device; if you are not signed in, clearing the app's data or uninstalling the app erases
+    your progress (the Remove Ads purchase can still be restored through Google Play — see
+    below). In the web version, see <em>Playing on a Web Game Portal</em> for how
     a portal can keep a copy of your progress.
   </p>
   <p>
@@ -251,12 +260,35 @@
     There is no in-app purchase in the web version.
   </p>
 
-  <h2>No Accounts, No Sign-In</h2>
+  <h2>Google Play Games Services (Play App)</h2>
   <p>
-    Pack the Van does not create or maintain user accounts, and the Play app does not use
-    Google Play Games Services: there is no sign-in, no Player ID, no leaderboard and no
-    cloud save in the Play app. On a web portal you may have an account with the portal
-    itself; that account is created and managed by the portal, not by Tinker Apps.
+    The Play app optionally integrates with Google Play Games Services for sign-in,
+    achievements, leaderboards and cloud saves (Saved Games). Pack the Van does not create or
+    maintain user accounts of its own; signing in uses your existing Google account, which is
+    created and managed by Google. If you already use Google Play Games on your device, it may
+    sign you in automatically when the game starts. Sign-in is optional: if you are not signed
+    in, your progress is stored only on your device and nothing is sent to Play Games.
+  </p>
+  <p>
+    If you are signed in, Google Play Games Services processes the following, for app
+    functionality:
+  </p>
+  <ul>
+    <li><strong>Your Play Games Player ID and profile</strong>, which link your Google account to your progress in this game.</li>
+    <li><strong>Saved game data</strong> — a copy of the save described under <em>Data We Collect</em> (routes delivered, stars, daily-route record, van look, settings and the gameplay tallies kept with it), so it can be restored after a reinstall or on another device. When two copies differ, the game combines them and keeps the best of both.</li>
+    <li><strong>Achievements and leaderboard scores</strong> — the achievements you unlock and your scores (total stars, routes delivered and longest daily streak) are stored with your Play Games profile. Leaderboard scores may be visible to other players, depending on your Google Play Games settings.</li>
+  </ul>
+  <p>
+    The game does not send your Player ID to Firebase Analytics, Firebase Crashlytics or
+    AdMob, and your saved game is not sent to them either. Tinker Apps does not store any of
+    this information on its own servers. Google Play Games Services is operated by Google
+    under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>;
+    you can manage your Play Games profile, its visibility and its data in the Google Play
+    Games app or at <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>.
+  </p>
+  <p>
+    On a web portal you may have an account with the portal itself; that account is created
+    and managed by the portal, not by Tinker Apps.
   </p>
 
   <h2>Our Other Games (Play App)</h2>
@@ -437,6 +469,7 @@
   <ul>
     <li><strong>AdMob</strong> — ad interaction and identifier data is retained per <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
     <li><strong>Firebase Analytics</strong> — event-level data is retained for a limited period configured within Firebase; aggregated data may be retained for longer. See <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase's privacy and security documentation</a>.</li>
+    <li><strong>Google Play Games Services</strong> — your Play Games profile, saved game, achievements and scores are kept by Google until you delete them or your Play Games profile.</li>
     <li><strong>Firebase Crashlytics</strong> — Firebase documents that Crashlytics crash traces and their associated identifiers are retained for <strong>90 days</strong> before removal begins.</li>
     <li><strong>Web portals</strong> — data handled by a portal's SDK, including a portal's copy of your save, is retained under that portal's policy.</li>
   </ul>
@@ -453,6 +486,7 @@
   </p>
   <ul>
     <li><strong>Local game data</strong> — in the Play app, uninstall the app or clear app data in your device settings; in the web version, clear your browser's site data for the portal. In either version, the in-game <em>Settings &gt; Reset progress</em> option erases your stars, delivered houses, packing in progress, daily-route record and van look and returns you to Route 1. ⚠️ It keeps your sound and display settings, does <em>not</em> revoke the Remove Ads purchase, and does not delete analytics or crash records already sent to Google.</li>
+    <li><strong>Your Google Play Games data</strong> (Play app, if you signed in) — <em>Reset progress</em> also overwrites your saved game in Play Games, so an older copy cannot bring reset progress back. Achievements already unlocked and leaderboard scores stay with your Play Games profile; you can delete that profile and its data in the Google Play Games app settings or at <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>.</li>
     <li><strong>A portal's copy of your save</strong> — where a portal keeps a copy of your save, <em>Reset progress</em> also overwrites it, so an older copy cannot bring reset progress back. For anything else a portal holds, use that portal's own account and privacy tools.</li>
     <li><strong>AdMob data</strong> — managed by Google; visit <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>, and reset or delete your advertising ID in your device settings under <em>Google &gt; Ads</em>.</li>
     <li><strong>Firebase Analytics &amp; Crashlytics data</strong> — processed by Google. This data is associated with device- or app-level identifiers rather than with an account or your name, and may not be individually accessible or deletable by Tinker Apps. For information about Google's privacy controls, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
@@ -479,6 +513,7 @@
     <li><strong>Withdraw or change ad consent</strong> (Play app, EEA, UK &amp; Switzerland) — open <em>Settings &gt; Manage Ad Privacy Options</em> in the app to re-open the Google consent message.</li>
     <li><strong>Opt out of personalized ads / reset your advertising ID</strong> (Play app) — in your device settings under <em>Settings &gt; Google &gt; Ads</em>.</li>
     <li><strong>Stop interstitial ads</strong> (Play app) — buy the optional Remove Ads purchase.</li>
+    <li><strong>Play Games sign-in</strong> (Play app) — optional; sign out or manage your profile and its visibility in the Google Play Games app.</li>
     <li><strong>Manage portal consent and data</strong> (web version) — use the portal's own consent and privacy settings.</li>
     <li><strong>Manage data held by Google</strong> — at <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>.</li>
     <li><strong>Remove local game data</strong> — uninstall the app or clear its data, clear your browser's site data, or use the in-game <em>Settings &gt; Reset progress</em> option.</li>
