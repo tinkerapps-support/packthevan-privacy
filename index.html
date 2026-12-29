@@ -36,7 +36,7 @@
 <body>
 
   <h1>Privacy Policy</h1>
-  <p class="subtitle">Who Packed This? &nbsp;·&nbsp; Effective: December 3, 2026 &nbsp;·&nbsp; Last updated: December 6, 2026</p>
+  <p class="subtitle">Who Packed This? &nbsp;·&nbsp; Effective: December 3, 2026 &nbsp;·&nbsp; Last updated: December 29, 2026</p>
 
   <h2>Overview</h2>
   <p>
@@ -171,9 +171,13 @@
   <p>
     In the Play app, if you are signed in to Google Play Games, a copy of this save is also
     kept in Google Play Saved Games so it can be restored after a reinstall or on another
-    device; if you are not signed in, clearing the app's data or uninstalling the app erases
-    your progress (the Remove Ads purchase can still be restored through Google Play — see
-    below). In the web version, see <em>Playing on a Web Game Portal</em> for how
+    device. Separately, if backup is turned on in your Android settings, Android may include
+    the app's stored data, including your save, in your device's backup (usually kept in your
+    Google account) and may restore it when you reinstall the app or set up a new device.
+    Android and Google handle that backup; Tinker Apps cannot see it. If you use neither
+    Play Games sign-in nor device backup, clearing the app's data or uninstalling the app
+    erases your progress (the Remove Ads purchase can still be restored through Google Play —
+    see below). In the web version, see <em>Playing on a Web Game Portal</em> for how
     a portal can keep a copy of your progress.
   </p>
   <p>
@@ -249,8 +253,7 @@
   <ul>
     <li>
       <strong>Remove Ads</strong> — a one-time, non-consumable purchase that turns off the
-      interstitial ads between routes. Optional rewarded ads stay available for anyone who
-      chooses to watch one. The purchase is linked to your Google Play account and restores
+      interstitial ads between routes and the rewarded ads before hints. The purchase is linked to your Google Play account and restores
       automatically on reinstall, or via the <em>Restore Purchases</em> option in the
       in-game Settings. There is no subscription, no in-game currency for sale, and no other
       purchase.
@@ -267,7 +270,8 @@
     maintain user accounts of its own; signing in uses your existing Google account, which is
     created and managed by Google. If you already use Google Play Games on your device, it may
     sign you in automatically when the game starts. Sign-in is optional: if you are not signed
-    in, your progress is stored only on your device and nothing is sent to Play Games.
+    in, nothing is sent to Play Games and your progress stays on your device, apart from any
+    Android device backup (see <em>Data We Collect</em>).
   </p>
   <p>
     If you are signed in, Google Play Games Services processes the following, for app
@@ -305,6 +309,15 @@
     to other games or app stores.
   </p>
 
+  <h2>Sharing (Play App)</h2>
+  <p>
+    You can share a picture of your packed van (<em>Save picture</em>) or a link to the game
+    (<em>Share this game</em>). Both open Android's own share menu, and nothing is shared
+    unless you choose an app there. The game does not upload the picture and does not learn
+    who you shared with. A temporary copy of the picture is kept in the app's cache on your
+    device. Whatever app you choose handles what you share under its own privacy policy.
+  </p>
+
   <h2>Google Play In-App Review (Play App)</h2>
   <p>
     The Play app may occasionally invite you to rate the game using the standard Google
@@ -332,8 +345,9 @@
     playing the daily route and your daily streak, reaching a few total-play-time milestones, rewarded and
     full-screen ad placements and whether an ad was watched, each step of the Remove Ads
     purchase (starting checkout, completing it, or the reason one did not complete),
-    whether a rating prompt was requested, allowed by Google Play or held back, and when
-    you tapped one of our other games (see <em>Our Other Games</em>)</li>
+    whether a rating prompt was requested, allowed by Google Play or held back, choosing a look for your van, sharing a
+      picture or the game, signing in to Play Games, being shown the Remove Ads offer, and when
+      you tapped one of our other games (see <em>Our Other Games</em>)</li>
     <li><strong>Purchase events, including the amount and currency</strong> of an in-app
     purchase you complete, so that revenue can be reported alongside gameplay. Tinker Apps
     never receives, sees, or stores your payment details — see <em>Google Play Billing</em>
@@ -389,7 +403,9 @@
   <p>
     The app uses this information only to provide an age-appropriate experience —
     specifically, to apply more restrictive, non-personalized advertising settings for users
-    who are minors and to turn off Firebase Analytics for them — and for legal compliance
+    who are minors and to turn off Firebase Analytics for them. Where age verification is
+    required by law and has not been completed, or the age range reported could include a
+    minor, the app applies the same settings as for a minor. The information is also used for legal compliance
     and safety, as permitted by these laws. In-app purchases are not restricted by the app
     based on this signal; purchases by minors are gated by Google Play's own
     parental-approval controls (such as Family Link / "Ask to Buy"). Tinker Apps does not
@@ -452,7 +468,7 @@
   <h2>International Data Transfers</h2>
   <p>
     Google services integrated into the Play app (AdMob, the User Messaging Platform,
-    Firebase Analytics, Firebase Crashlytics, Google Play Billing, Play Age Signals, and
+    Firebase Analytics, Firebase Crashlytics, Google Play Games Services, Google Play Billing, Play Age Signals, and
     Google Play In-App Review) may transfer and process data in the United States and other
     countries. Google may transfer and process this data internationally in accordance with
     applicable data protection laws and the safeguards described in
@@ -475,7 +491,8 @@
   </ul>
   <p>
     Local game data is retained on your device until you uninstall the app or clear its data
-    (Play app), or clear your browser's site data (web version). Any support correspondence
+    (Play app), or clear your browser's site data (web version). A copy in an Android device
+    backup is kept by Google under your backup settings. Any support correspondence
     you send us is retained only as long as needed to handle your request.
   </p>
 
@@ -487,6 +504,7 @@
   <ul>
     <li><strong>Local game data</strong> — in the Play app, uninstall the app or clear app data in your device settings; in the web version, clear your browser's site data for the portal. In either version, the in-game <em>Settings &gt; Reset progress</em> option erases your stars, delivered houses, packing in progress, daily-route record and van look and returns you to Route 1. ⚠️ It keeps your sound and display settings, does <em>not</em> revoke the Remove Ads purchase, and does not delete analytics or crash records already sent to Google.</li>
     <li><strong>Your Google Play Games data</strong> (Play app, if you signed in) — <em>Reset progress</em> also overwrites your saved game in Play Games, so an older copy cannot bring reset progress back. Achievements already unlocked and leaderboard scores stay with your Play Games profile; you can delete that profile and its data in the Google Play Games app settings or at <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>.</li>
+    <li><strong>Android device backup</strong> (Play app, if backup is turned on) — turn off backup or delete your device's backup in your Android or Google account settings. Otherwise an older copy of your progress may come back when you reinstall the app.</li>
     <li><strong>A portal's copy of your save</strong> — where a portal keeps a copy of your save, <em>Reset progress</em> also overwrites it, so an older copy cannot bring reset progress back. For anything else a portal holds, use that portal's own account and privacy tools.</li>
     <li><strong>AdMob data</strong> — managed by Google; visit <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>, and reset or delete your advertising ID in your device settings under <em>Google &gt; Ads</em>.</li>
     <li><strong>Firebase Analytics &amp; Crashlytics data</strong> — processed by Google. This data is associated with device- or app-level identifiers rather than with an account or your name, and may not be individually accessible or deletable by Tinker Apps. For information about Google's privacy controls, see <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</li>
@@ -510,9 +528,9 @@
     You have several controls over the data processed through the game:
   </p>
   <ul>
-    <li><strong>Withdraw or change ad consent</strong> (Play app, EEA, UK &amp; Switzerland) — open <em>Settings &gt; Manage Ad Privacy Options</em> in the app to re-open the Google consent message.</li>
+    <li><strong>Withdraw or change ad consent</strong> (Play app, EEA, UK, Switzerland &amp; U.S. states with privacy laws) — open <em>Settings &gt; Manage Ad Privacy Options</em> in the app to open the Google privacy message.</li>
     <li><strong>Opt out of personalized ads / reset your advertising ID</strong> (Play app) — in your device settings under <em>Settings &gt; Google &gt; Ads</em>.</li>
-    <li><strong>Stop interstitial ads</strong> (Play app) — buy the optional Remove Ads purchase.</li>
+    <li><strong>Stop ads</strong> (Play app) — buy the optional Remove Ads purchase.</li>
     <li><strong>Play Games sign-in</strong> (Play app) — optional; sign out or manage your profile and its visibility in the Google Play Games app.</li>
     <li><strong>Manage portal consent and data</strong> (web version) — use the portal's own consent and privacy settings.</li>
     <li><strong>Manage data held by Google</strong> — at <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>.</li>
@@ -580,7 +598,9 @@
     Tinker Apps does not sell personal information for money and does not maintain user
     accounts or personal profiles. However, the use of advertising identifiers by Google
     AdMob to serve personalized ads may be considered &ldquo;sharing&rdquo; for cross-context
-    behavioral advertising under the CPRA. You can opt out of this by enabling
+    behavioral advertising under the CPRA. In U.S. states with
+    these laws you can opt out in the Play app under <em>Settings &gt; Manage Ad Privacy
+    Options</em>. Anywhere, you can also opt out by enabling
     <em>Opt out of Ads Personalization</em> (or deleting your advertising ID) in your device
     settings (<em>Settings &gt; Google &gt; Ads</em>); users in the EEA, UK, and Switzerland
     can manage their personalized-ads consent through the in-app consent message and the
@@ -619,7 +639,7 @@
     Local game data in the Play app is protected by Android's standard application
     sandboxing; in the web version it is held in your browser's storage for the portal's
     site. All data transmitted between the Play app and the integrated Google services
-    (AdMob, Firebase, Play Billing, Play Age Signals, In-App Review) is encrypted in transit
+    (AdMob, Firebase, Play Games Services, Play Billing, Play Age Signals, In-App Review) is encrypted in transit
     using industry-standard protocols (HTTPS/TLS), and data handled by those services is
     subject to Google's security practices. Web portals serve the game and their SDKs over
     HTTPS. No method of electronic transmission is completely secure.
